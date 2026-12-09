@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Datenschutz — Skelett Erklärt</title>
+<style>
+  :root{color-scheme:dark}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:#080b0e;color:#efe7d8;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+       line-height:1.65;padding:48px 24px}
+  main{max-width:720px;margin:0 auto}
+  h1{font-size:clamp(28px,6vw,44px);line-height:1.1;letter-spacing:-.02em;margin-bottom:8px}
+  .stand{color:#63747d;font-size:14px;margin-bottom:32px}
+  h2{font-size:19px;margin:28px 0 8px;color:#63e85c}
+  p,li{color:#c3d1d8}
+  ul{padding-left:22px}
+  a{color:#63e85c}
+  code{background:#111820;border:1px solid #1e2b35;border-radius:6px;padding:1px 6px;font-size:14px}
+  footer{margin-top:40px;color:#63747d;font-size:14px}
+</style>
+</head>
+<body>
+<main>
+  <h1>Datenschutz</h1>
+  <p class="stand">Gilt für die Anwendung „Skelett Erklärt“ und diese Seite. Stand: Dezember 2026.</p>
+
+  <h2>Worum es geht</h2>
+  <p>Diese Anwendung verbindet sich über die YouTube Data API ausschließlich mit dem eigenen Kanal
+     „Skelett Erklärt“. Sie lädt dort eigene Videos hoch, liest die eigene Videoliste und entfernt eigene
+     Videos. Andere Funktionen der API werden nicht genutzt.</p>
+
+  <h2>Welche Daten verarbeitet werden</h2>
+  <ul>
+    <li><strong>Nur eigene Daten:</strong> Videodateien, Titel, Beschreibungen und Schlagwörter, die zu diesem
+        Kanal gehören.</li>
+    <li><strong>Keine Daten Dritter:</strong> Es werden keine Zuschauerdaten, keine Kommentare, keine Profile
+        und keine Daten anderer Kanäle gelesen oder gespeichert.</li>
+    <li><strong>Kein Tracking:</strong> Diese Seite setzt keine Cookies, keine Analyse-Werkzeuge und keine Werbung
+        ein.</li>
+  </ul>
+
+  <h2>Zugangsdaten</h2>
+  <p>Der Zugang zum Kanal läuft über ein OAuth-Token von Google. Es wird ausschließlich als verschlüsseltes
+     Geheimnis im eigenen GitHub-Repository (GitHub Actions Secrets) gespeichert und liegt nie im
+     Quellcode. Das Token kann jederzeit unter
+     <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a> widerrufen werden.</p>
+
+  <h2>Speicherort und Weitergabe</h2>
+  <p>Es gibt keinen eigenen Server und keine eigene Datenbank. Verarbeitet wird auf den Servern von GitHub
+     (zum Rendern und Hochladen) und bei YouTube (zum Veröffentlichen). Eine Weitergabe an Dritte findet
+     nicht statt, außer soweit GitHub und Google die Verarbeitung technisch übernehmen.</p>
+
+  <h2>Kontakt</h2>
+  <p>Fragen zum Datenschutz: über die Kanalseite
+     <a href="https://www.youtube.com/@SkelettErkl%C3%A4rt-MC">Skelett Erklärt</a>.</p>
+
+  <footer><a href="index.html">Zur Startseite</a></footer>
+</main>
+</body>
+</html>
